@@ -1,0 +1,3 @@
+Place your images here if you want (e.g., hero background, athlete photo, icons).
+This project currently uses CSS gradients instead of external images.
+
